@@ -1,10 +1,10 @@
-# Glow - Landing Page Cosmétique ✨
+# RoseaStudio✨
 
-Bienvenue sur **Glow**, une landing page moderne et élégante conçue pour une marque de cosmétiques premium. Ce projet met l'accent sur une expérience utilisateur fluide, un design épuré et des animations captivantes.
+Bienvenue sur **RoseaStudio**, une landing page moderne et élégante conçue pour une marque de cosmétiques premium. Ce projet met l'accent sur une expérience utilisateur fluide, un design épuré et des animations captivantes.
 
 ## 🚀 Aperçu du projet
 
-Glow est une vitrine interactive qui présente des produits de soin de la peau avec une esthétique "soft-glam". Le site est entièrement responsive et optimisé pour tous les écrans.
+RoseaStudio est une vitrine interactive qui présente des produits de soin de la peau avec une esthétique "soft-glam". Le site est entièrement responsive et optimisé pour tous les écrans.
 
 ## ✨ Fonctionnalités
 
@@ -43,4 +43,4 @@ Glow est une vitrine interactive qui présente des produits de soin de la peau a
 
 ---
 
-Réalisé avec ❤️ par [Ton Nom/Pseudo]
+Réalisé avec ❤️ par Rokheya
